@@ -1,0 +1,6 @@
+faster-whisper
+playwright
+requests
+python-dotenv
+Pillow
+google-generativeai
